@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN E-Commerce Product Listing System
 
 A full-stack e-commerce product listing application built with MongoDB, Express.js, React.js, Node.js, and Redux Toolkit.
@@ -427,3 +428,7 @@ Your Name
 ## Support
 
 For issues and questions, please open an issue on GitHub.
+=======
+# -MERN-E-Commerce-Product-Listing-System-
+ MERN E-Commerce Product Listing System 
+>>>>>>> 8ce81a2afe2a2ece07f697b6d896cf5d1ffa1786
